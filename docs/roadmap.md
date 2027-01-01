@@ -12,7 +12,7 @@ reviewed by a lawyer before we describe a feature as ready; open points live in
 - DPDP consent checker (CLI + library) with JSON and HTML gap reports
 - Docker quickstart built from source
 
-## v0.2: records (built, not yet released)
+## v0.2: records (built, included in the first release)
 
 - Consent receipts stored on the server for every decision: purposes, decision, notice version,
   language, time, and a hashed visitor ID
@@ -21,14 +21,14 @@ reviewed by a lawyer before we describe a feature as ready; open points live in
 - Purpose-based retention with automatic erasure jobs
 - CSV and JSON export of all of the above
 
-## v0.3: children and breaches (built, not yet released)
+## v0.3: children and breaches (built, included in the first release)
 
 - Age gate and a pluggable parental-consent provider interface (no identity verification of our
   own); tracking, behavioural and advertising purposes blocked by default for under-18s
 - Breach incident module: incident form, 72-hour countdown with reminders, DRAFT notices for the
   Data Protection Board and affected people, incident log
 
-## v0.4: one flow everywhere, Consent Managers (built, not yet released)
+## v0.4: one flow everywhere, Consent Managers (built, included in the first release)
 
 - `strictest_global` regime: the DPDP flow for everyone, with GPC honoured and consent capped at
   a year

@@ -68,7 +68,7 @@ Always branch from `main` unless you are working on pre-release features that ex
 ## Making a Change
 
 1. **Find or create an issue** — describe what you want to build or fix before writing code.
-2. **Read the relevant plan** — every significant design decision is already documented in `plans/`. Do not propose architecture changes without first reading the applicable plan file.
+2. **Read the relevant guide** — start with [AGENTS.md](./AGENTS.md) and the guides in [docs/](./docs/). (The `plans/` files that AGENTS.md mentions are upstream's internal notes and are not in this repository.)
 3. **Branch** — `git checkout -b feat/your-feature-name`
 4. **Code** — follow the conventions in [AGENTS.md](./AGENTS.md).
 5. **Verify** — run the checklist below before committing.

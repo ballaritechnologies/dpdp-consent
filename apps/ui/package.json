@@ -7,6 +7,11 @@
     "name": "Santosh Ojha",
     "url": "https://santosh.top"
   },
+  "contributors": [
+    {
+      "name": "Ballari Technologies Private Limited"
+    }
+  ],
   "keywords": [
     "gdpr",
     "cookie-consent",
@@ -19,11 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/santoshe61/consenti.git"
+    "url": "git+https://github.com/ballaritechnologies/dpdp-consent.git",
+    "directory": "apps/ui"
   },
-  "homepage": "https://consenti.dev",
+  "homepage": "https://github.com/ballaritechnologies/dpdp-consent#readme",
   "bugs": {
-    "url": "https://github.com/santoshe61/consenti/issues"
+    "url": "https://github.com/ballaritechnologies/dpdp-consent/issues"
   },
   "type": "module",
   "main": "./dist/index.umd.js",

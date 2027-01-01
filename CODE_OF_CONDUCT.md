@@ -53,9 +53,11 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at:
+reported privately to the community leaders responsible for enforcement through
+GitHub's private reporting form for this repository (start the title with
+`[CONDUCT]`; only the maintainers can see it):
 
-**support@consenti.dev**
+**<https://github.com/ballaritechnologies/dpdp-consent/security/advisories/new>**
 
 All complaints will be reviewed and investigated promptly and fairly.
 

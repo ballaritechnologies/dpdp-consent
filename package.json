@@ -39,6 +39,7 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
+    "node-html-parser": "^9.1.0",
     "postcss": "^8.5.26"
   },
   "packageManager": "npm@10.9.2",

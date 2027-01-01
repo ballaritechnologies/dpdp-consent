@@ -1,5 +1,11 @@
 # Collaborator Guide
 
+> **Ijazat does not publish to npm yet.** The `@consenti/*` package names on npm belong to upstream
+> Consenti, so the npm release steps below (the release Action, `NPM_TOKEN`, `publish-packages`) are
+> upstream's process, kept for reference, and must not be run from this repository. Ijazat releases
+> are GitHub releases with notes in [docs/releases](./docs/releases/); people install from source or
+> with Docker. The branch, changeset and review conventions below do apply.
+
 How to contribute to Consenti and how releases reach npm.
 
 ---
@@ -34,7 +40,7 @@ A collaborator has write access to the repository and can:
 - Approve and trigger releases
 
 Collaborators must not:
-- Force-push to `master` or `next` without maintainer approval
+- Force-push to `main` or `next` without maintainer approval
 - Publish packages unilaterally — all releases go through the automated workflow
 - Change license, project scope, or locked tech decisions without maintainer sign-off
 
@@ -45,8 +51,8 @@ Collaborators must not:
 ### One-time setup
 
 ```bash
-git clone https://github.com/santoshe61/consenti.git
-cd consenti
+git clone https://github.com/ballaritechnologies/dpdp-consent.git ijazat
+cd ijazat
 npm install
 ```
 
@@ -109,7 +115,7 @@ git commit -m "feat: add GPC signal detection"
 # the .changeset/*.md file goes in the same commit as the code change
 ```
 
-#### 4. Open a pull request to `master`
+#### 4. Open a pull request to `main`
 
 CI runs typecheck, lint, build, and audit on every PR. All must pass before merge.
 
@@ -170,7 +176,7 @@ GitHub Action (publish.yml) fires on every push to main
 
 ### The "Version Packages" PR — your release decision
 
-After one or more feature PRs land on `master`, the Action automatically opens (or updates) a PR titled **"chore: version packages"**. This PR contains:
+After one or more feature PRs land on `main`, the Action automatically opens (or updates) a PR titled **"chore: version packages"**. This PR contains:
 
 - Bumped `package.json` versions in all packages
 - Updated `CHANGELOG.md` for `@consenti/ui` and `@consenti/api`
@@ -198,7 +204,7 @@ The Action publishes automatically — you do nothing else. Watch progress in th
 
 - Both packages are live on npm at the new version
 - Git tags are pushed (`@consenti/ui@0.3.0`, `@consenti/api@0.3.0`)
-- CHANGELOG.md is committed to `master`
+- CHANGELOG.md is committed to `main`
 
 Optionally create a GitHub Release from the new tag with the changelog text. This is cosmetic but improves discoverability.
 
@@ -219,7 +225,7 @@ Do not approve PRs you authored yourself (except trivial chores).
 
 - Use **squash merge** for feature branches — keeps `main` history clean.
 - Use **merge commit** for long-lived branches (`next` → `main`) to preserve history.
-- Never rebase or amend commits on `master` or `next`.
+- Never rebase or amend commits on `main` or `next`.
 - Delete the source branch after merge.
 
 ### One-time secrets setup (do this once per repo)
@@ -313,4 +319,4 @@ npm install @consenti/ui@next @consenti/api@next
 
 ## Questions?
 
-Open a GitHub Discussion or contact the maintainer at support@consenti.dev.
+Open a [GitHub issue](https://github.com/ballaritechnologies/dpdp-consent/issues).

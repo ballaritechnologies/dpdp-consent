@@ -28,10 +28,12 @@ ENV NODE_ENV=production
 # CONSENTI_DB_DRIVER=postgresql|mysql|mongodb; the default node:sqlite driver is built into Node.
 RUN --mount=type=secret,id=ca,required=false \
     if [ -f /run/secrets/ca ]; then export NODE_EXTRA_CA_CERTS=/run/secrets/ca; fi && \
-    npm init -y >/dev/null && npm install --omit=dev --no-audit --no-fund pg mysql2 mongodb
+    npm init -y >/dev/null && npm install --omit=dev --no-audit --no-fund pg@8 mysql2@3 mongodb@7
 COPY --from=build /src/apps/api/package.json ./node_modules/@consenti/api/package.json
 COPY --from=build /src/apps/api/dist ./node_modules/@consenti/api/dist
 COPY docker/server.mjs ./server.mjs
+# Apache 2.0 section 4: recipients of the image get the license and the attribution notices.
+COPY LICENSE NOTICE ./
 ENV CONSENTI_DB_DRIVER=node:sqlite
 ENV CONSENTI_DB_PATH=/data/consenti-data
 RUN mkdir -p /data && chown node:node /data

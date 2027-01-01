@@ -10,6 +10,9 @@ concurrency: ${{ github.workflow }}-${{ github.ref }}
 jobs:
   release:
     name: Release
+    # Upstream's npm release. The @consenti/* names on npm belong to upstream, so this must never
+    # run in the Ijazat repository. Kept (rather than deleted) so upstream merges stay clean.
+    if: github.repository == 'santoshe61/consenti'
     runs-on: ubuntu-latest
     permissions:
       contents: write

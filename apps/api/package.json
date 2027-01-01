@@ -7,6 +7,11 @@
     "name": "Santosh Ojha",
     "url": "https://santosh.top"
   },
+  "contributors": [
+    {
+      "name": "Ballari Technologies Private Limited"
+    }
+  ],
   "keywords": [
     "gdpr",
     "consent-management",
@@ -20,11 +25,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/santoshe61/consenti.git"
+    "url": "git+https://github.com/ballaritechnologies/dpdp-consent.git",
+    "directory": "apps/api"
   },
-  "homepage": "https://consenti.dev",
+  "homepage": "https://github.com/ballaritechnologies/dpdp-consent#readme",
   "bugs": {
-    "url": "https://github.com/santoshe61/consenti/issues"
+    "url": "https://github.com/ballaritechnologies/dpdp-consent/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",
@@ -65,8 +71,8 @@
     "@types/pg": "^8.20.4",
     "autoprefixer": "^10.5.4",
     "lucide-react": "^1.28.0",
-    "mongodb": "^7.5.0",
-    "mysql2": "^3.23.2",
+    "mongodb": "^7.9.0",
+    "mysql2": "^3.25.0",
     "node-sqlite3-wasm": "^0.8.60",
     "pg": "^8.0.0",
     "postcss": "^8.5.26",

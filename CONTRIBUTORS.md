@@ -1,10 +1,11 @@
 # Contributors
 
-Thank you to everyone who has contributed to Consenti.
+Ijazat is maintained by Ballari Technologies Private Limited and is built on Consenti. Thank you to
+everyone who has contributed to either project.
 
 ---
 
-## Core Team
+## Upstream Consenti
 
 | Name | Role | GitHub |
 |------|------|--------|

@@ -1,0 +1,14 @@
+<svg width="132" height="132" viewBox="0 0 132 132" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ijazat">
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="tick" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="66" cy="66" r="50" fill="none" stroke="url(#ring)" stroke-width="16"/>
+  <path d="M43 67 L59 83 L90 48" fill="none" stroke="url(#tick)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
